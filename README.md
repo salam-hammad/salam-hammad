@@ -17,7 +17,7 @@
 
 ## 🧠 About Me
 
-Hello! I'm Salam Hammad, a *Full-Stack Laravel Developer* based in Gaza, Palestine 🇵🇸. With 2+ years of hands-on experience, I specialize in crafting secure and scalable web applications across education, healthcare, and e-commerce sectors.
+Hello! I'm Salam Hammad, a *Full-Stack Laravel Developer* based in Gaza, Palestine 🇵🇸. With 4+ years of hands-on experience, I specialize in crafting secure and scalable web applications across education, healthcare, and e-commerce sectors.
 
 🚀 I’m passionate about:
 - Writing *clean, testable code* using modern standards and design patterns.
